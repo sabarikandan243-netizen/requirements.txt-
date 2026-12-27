@@ -566,7 +566,7 @@ Respond in the exact language of the latest user message.
 
     response = client.models.generate_content(
 
-        model="gemini-flash-latest",
+        model="gemini-4-hydrogen",
 
         contents=prompt,
 
